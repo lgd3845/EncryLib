@@ -1,4 +1,4 @@
-# ENCRY_LIB
+# EncryptLib
 
 高性能国密保密文件库原型，使用 C++20 实现，生成原生 Linux 可执行文件 `encrylib`。
 
